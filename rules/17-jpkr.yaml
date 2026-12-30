@@ -1,4 +1,4 @@
-# 🎬 日韩媒体 | 48 条规则 | 由 ssfly-new.yaml 自动生成
+# 🎬 日韩媒体 | 46 条规则 | 由 ssfly-new.yaml 自动生成
 payload:
   - "DOMAIN-SUFFIX,dmc.nico"
   - "DOMAIN-SUFFIX,nicovideo.jp"
@@ -27,8 +27,6 @@ payload:
   - "DOMAIN-SUFFIX,hayabusa.media"
   - "DOMAIN,api-abematv.bucketeer.jp"
   - "DOMAIN-KEYWORD,abematv.akamaized.net"
-  - "DOMAIN-SUFFIX,ameba.jp"
-  - "DOMAIN-SUFFIX,hayabusa.io"
   - "DOMAIN-SUFFIX,pixiv.net"
   - "DOMAIN-SUFFIX,pximg.net"
   - "DOMAIN-SUFFIX,navismithapis-cdn.com"

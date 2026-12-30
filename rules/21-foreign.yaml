@@ -1,4 +1,4 @@
-# 🌏 国外网站 | 5587 条规则 | 由 ssfly-new.yaml 自动生成
+# 🌏 国外网站 | 5583 条规则 | 由 ssfly-new.yaml 自动生成
 payload:
   - "DOMAIN-SUFFIX,blog.google"
   - "DOMAIN-SUFFIX,googletraveladservices.com"
@@ -10,9 +10,6 @@ payload:
   - "DOMAIN,mtalk.google.com"
   - "DOMAIN-SUFFIX,dler.cloud"
   - "DOMAIN-SUFFIX,dlercloud.com"
-  - "DOMAIN,dl.google.com"
-  - "DOMAIN,mtalk.google.com"
-  - "DOMAIN-SUFFIX,googletraveladservices.com"
   - "DOMAIN-SUFFIX,1password.com"
   - "DOMAIN-SUFFIX,adguard.org"
   - "DOMAIN-SUFFIX,bit.no.com"
@@ -716,7 +713,6 @@ payload:
   - "DOMAIN-SUFFIX,blockcn.com"
   - "DOMAIN-SUFFIX,blockless.com"
   - "DOMAIN-SUFFIX,blog.de"
-  - "DOMAIN-SUFFIX,blog.google"
   - "DOMAIN-SUFFIX,blog.jp"
   - "DOMAIN-SUFFIX,blogblog.com"
   - "DOMAIN-SUFFIX,blogcatalog.com"

@@ -1,6 +1,6 @@
-# 🎯 全球直连 | 33 条规则 | 由 ssfly-new.yaml 自动生成
+# 🎯 全球直连 | 35 条规则 | 由 ssfly-new.yaml 自动生成
 payload:
-  - "IP-CIDR,117.72.33.3/32,DIRECT,no-resolve"
+  - "IP-CIDR,117.72.33.3/32,no-resolve"
   - "IP-CIDR,127.0.0.1/32,no-resolve"
   - "DOMAIN-SUFFIX,local"
   - "IP-CIDR,192.168.0.0/16,no-resolve"
@@ -34,3 +34,4 @@ payload:
   - "DOMAIN,msg.umengcloud.com"
   - "DOMAIN,steamcontent.com"
   - "DOMAIN,akamaihd.net"
+  - "DOMAIN-SUFFIX,spotilocal.com"

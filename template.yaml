@@ -1,5 +1,5 @@
 # MiSub 订阅模板：节点（proxies）由 MiSub 自动注入；策略组与规则集托管在本仓库
-# 规则按原配置的 25 个连续策略段切分，匹配顺序与原文件完全一致
+# 规则按原配置的策略段切分；AI 规则集（25/26）与 Spotify 提前匹配，避免被通用规则截获
 mixed-port: 7890
 socks-port: 7891
 allow-lan: false
@@ -31,6 +31,7 @@ dns:
     - '*.lan'
     - +.local
     - localhost.ptlogin2.qq.com
+    - +.spotilocal.com
 proxy-groups:
   - name: 🔰 节点选择
     type: select
@@ -45,6 +46,22 @@ proxy-groups:
     interval: 300
     proxies:
       - 🎯 全球直连
+    include-all: true
+    exclude-filter: (?i)(剩余流量|套餐到期|距离下次重置|官网|过期)
+  - name: 🤖 国内AI
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🔰 节点选择
+      - ♻️ 自动选择
+    include-all: true
+    exclude-filter: (?i)(剩余流量|套餐到期|距离下次重置|官网|过期)
+  - name: 🤖 外区AI
+    type: select
+    proxies:
+      - 🔰 节点选择
+      - 🎯 全球直连
+      - ♻️ 自动选择
     include-all: true
     exclude-filter: (?i)(剩余流量|套餐到期|距离下次重置|官网|过期)
   - name: 🎵 TikTok
@@ -375,6 +392,18 @@ rule-providers:
     url: https://gcore.jsdelivr.net/gh/ssfly33/misub-rules@main/rules/24-telegram.yaml
     path: ./ruleset/24-telegram.yaml
     interval: 86400
+  rp-25-ai-cn:
+    type: http
+    behavior: classical
+    url: https://gcore.jsdelivr.net/gh/ssfly33/misub-rules@main/rules/25-ai-cn.yaml
+    path: ./ruleset/25-ai-cn.yaml
+    interval: 86400
+  rp-26-ai-foreign:
+    type: http
+    behavior: classical
+    url: https://gcore.jsdelivr.net/gh/ssfly33/misub-rules@main/rules/26-ai-foreign.yaml
+    path: ./ruleset/26-ai-foreign.yaml
+    interval: 86400
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
   - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
@@ -385,11 +414,13 @@ rules:
   - DST-PORT,53,🌐 DNS 出口
   - RULE-SET,rp-01-yunhai,🐟 云海
   - RULE-SET,rp-02-ps,🐟 ps
+  - RULE-SET,rp-25-ai-cn,🤖 国内AI
+  - RULE-SET,rp-26-ai-foreign,🤖 外区AI
   - RULE-SET,rp-03-direct,🎯 全球直连
+  - RULE-SET,rp-07-spotify,🎵 spotify
   - RULE-SET,rp-04-microsoft,Ⓜ️ 微软服务
   - RULE-SET,rp-05-direct,DIRECT
   - RULE-SET,rp-06-hbo,🎬 HBO
-  - RULE-SET,rp-07-spotify,🎵 spotify
   - RULE-SET,rp-08-direct,DIRECT
   - RULE-SET,rp-09-direct,🎯 全球直连
   - RULE-SET,rp-10-games,🎮 游戏平台

@@ -1,4 +1,4 @@
-# 🎯 全球直连 | 44 条规则 | 由 ssfly-new.yaml 自动生成
+# 🎯 全球直连 | 43 条规则 | 由 ssfly-new.yaml 自动生成
 payload:
   - "DOMAIN-SUFFIX,services.googleapis.cn"
   - "DOMAIN-SUFFIX,www.dogfight360.com"
@@ -41,6 +41,5 @@ payload:
   - "DOMAIN,xz.pphimalayanrt.com"
   - "DOMAIN-SUFFIX,cm.steampowered.com"
   - "DOMAIN-SUFFIX,steamchina.com"
-  - "DOMAIN-SUFFIX,steamcontent.com"
   - "DOMAIN-SUFFIX,steamserver.net"
   - "DOMAIN-SUFFIX,steamusercontent.com"
