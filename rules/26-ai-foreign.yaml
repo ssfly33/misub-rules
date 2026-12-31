@@ -1,4 +1,4 @@
-# 🤖 外区AI | 253 条规则
+# 🤖 外区AI | 256 条规则
 payload:
   - "PROCESS-NAME,ChatGPT.exe"
   - "PROCESS-NAME,ChatGPT"
@@ -253,3 +253,6 @@ payload:
   - "DOMAIN-SUFFIX,trae.ai"
   - "DOMAIN-SUFFIX,marscode.com"
   - "DOMAIN-SUFFIX,siliconflow.com"
+  - "DOMAIN-SUFFIX,workbuddy.ai"
+  - "DOMAIN-SUFFIX,workbuddystatic-intl.com"
+  - "DOMAIN-SUFFIX,codebuddy.ai"
